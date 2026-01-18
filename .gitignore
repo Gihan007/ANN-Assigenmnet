@@ -1,0 +1,11 @@
+# Ignore large dataset files
+creditcard.csv
+*.csv
+
+# Ignore model files if too large
+fraud_detection_model.h5
+
+# Other common ignores
+__pycache__/
+*.pyc
+.DS_Store
